@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "MyWebApp",
+    "slug": "mywebapp",
+    "ios": {
+      "bundleIdentifier": "com.mycompany.mywebapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera for website uploads.",
+        "NSMicrophoneUsageDescription": "This app uses the microphone for website recordings."
+      }
+    },
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
